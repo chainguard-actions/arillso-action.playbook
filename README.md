@@ -6,9 +6,9 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 ## Versions
 
-| Version | Tag | Upstream commit |
-|---------|-----|-----------------|
-| 0.5.0 | [`0.5.0`](https://github.com/chainguard-actions/arillso-action.playbook/tree/0.5.0) | [`3fa4d0b`](https://github.com/arillso/action.playbook/commit/3fa4d0bcd270c84fbc77ab3df8f54dafd118e9f2) |
+| Version | Tag | Upstream commit | Hardening report |
+|---------|-----|-----------------|------------------|
+| 0.5.0 | [`0.5.0`](https://github.com/chainguard-actions/arillso-action.playbook/tree/0.5.0) | [`3fa4d0b`](https://github.com/arillso/action.playbook/commit/3fa4d0bcd270c84fbc77ab3df8f54dafd118e9f2) | [`HARDENING.md`](https://github.com/chainguard-actions/arillso-action.playbook/blob/0.5.0/HARDENING.md) |
 
 ## Privacy
 
